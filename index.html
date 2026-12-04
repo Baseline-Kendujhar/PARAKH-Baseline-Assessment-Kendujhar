@@ -555,7 +555,6 @@ table.t td.lvl span{display:inline-flex;align-items:center;gap:6px;}
   </section>
 </section>
 
-<div class="footnote" id="footnote"></div>
 </div>
 
 <!-- student detail -->
@@ -1148,10 +1147,6 @@ function fillClusterSelect(id, blockCode, allLabel){
 function renderStatic(){
   document.getElementById('hdrLogos').innerHTML = logoImg('nipun') + logoImg('parakh','sq');
   document.getElementById('pkLogo').innerHTML = logoImg('parakh');
-  document.getElementById('footnote').innerHTML = `Kendujhar PARAKH Baseline Assessment · Data: ${esc(META.source)} · Built ${esc(META.built)} · ` +
-    `${fmt(DIST.n)} children shown; ${META.excludedRoll0} record(s) with Roll Number 0 are not shown. ` +
-    `Enrolment is the Grade 2 figure from the School Details sheet (where a school's submissions differ, the figure recorded most often is used). ` +
-    `Phala: 80%+ items correct · Phula: 60–79% · Kadha: below 60%.`;
   document.querySelectorAll('.btn').forEach(b => b.innerHTML = b.innerHTML.replace('__DL__', DL_ICON).replace('__XL__', XL_ICON));
   const setH = () => document.documentElement.style.setProperty('--hdr-h', document.querySelector('.hdr').offsetHeight + 'px');
   window.addEventListener('resize', setH); setH();
